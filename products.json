@@ -1,0 +1,57 @@
+[
+  {
+    "name": "computer",
+    "price": "110",
+    "img": "asset/Dell Inspiron.jpeg"
+  },
+  {
+    "name": "laptop",
+    "price": "120",
+    "img": "asset/Leneo Gaming.jpeg"
+  },
+  {
+    "name": "comp1",
+    "price": "123",
+    "img": "asset/ROG Strix.jpeg"
+  },
+  {
+    "name": "laptop111",
+    "price": "12345",
+    "img": "asset/Macbook Air.jpeg"
+  },
+  {
+    "name": "mobile111",
+    "price": "1233443",
+    "img": "fhjj"
+  },
+  {
+    "name": "xyz",
+    "price": "123",
+    "img": "hkkl"
+  },
+  {
+    "name": "shoes",
+    "price": "122",
+    "img": "11"
+  },
+  {
+    "name": "buds",
+    "price": "555",
+    "img": "asset/samsung galaxy.jpg"
+  },
+  {
+    "name": "shoes",
+    "price": "1234",
+    "img": "hh"
+  },
+  {
+    "name": "bag",
+    "price": "666",
+    "img": "5"
+  },
+  {
+    "name": "shoes",
+    "price": "4444",
+    "img": "rr"
+  }
+]
